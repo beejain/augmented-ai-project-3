@@ -1,0 +1,7 @@
+{
+  "name": "ProtoPilot",
+  "description": "AI-powered debugger for design prototypes. Analyze, plan, and fix UI/UX issues systematically.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
